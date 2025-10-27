@@ -1,0 +1,27 @@
+# dbt specific
+target/
+dbt_packages/
+logs/
+dbt_modules/
+
+# Credentials - CRITICAL!
+profiles.yml
+.user.yml
+
+# Environment files
+.env
+.env.local
+
+# Python virtual environments
+.venv/
+venv/
+env/
+*.pyc
+__pycache__/
+
+# OS files
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
